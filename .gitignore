@@ -1,5 +1,7 @@
-.env
-lib/
-out/
 cache/
+logs/
 .DS_Store
+rpc.sh
+out/
+corpus/
+crytic-export/

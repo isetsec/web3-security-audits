@@ -1,0 +1,6 @@
+testMode: assertion
+testLimit: 100
+shrinkLimit: 5000
+seqLen: 100
+coverage: true
+corpusDir: corpus
