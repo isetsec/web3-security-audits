@@ -7,11 +7,23 @@ Independent Smart Contract Security Researcher based in Batam, Indonesia.
 - Smart Contract Exploit Reproduction (Foundry PoC)
 - Mathematical Logic & State Transition Analysis
 - Access Control & Signature Verification Flaws
-- Terminal Execution (Cast, cURL)
 
-## Research Methodology
-1. **Trace the Logic**: Analyze smart contract source code for mathematical operations and state changes.
-2. **Edge Case Testing**: Test input extremes (0, `type(uint256).max`) and verify invariant safety.
-3. **Hypothesis Formulation**: Define the exact condition, execution path, and potential loss.
-4. **Proof of Concept**: Build an isolated Foundry test to replicate the vulnerability and verify the impact.
-5. **Disclosure**: Document findings transparently for bounty programs (Immunefi, Cantina, Code4rena).
+## Proof of Work (PoCs)
+This repository contains my exploit reproductions and security research. 
+
+### Damn Vulnerable DeFi (Completed)
+*   [x] SideEntrance (Flashloan Manipulation)
+*   [x] Truster (Arbitrary Call)
+*   [x] The Rewarder (Accounting Flaw)
+*   (Tambahkan challenge lain yang sudah kamu selesaikan di sini)
+
+### CTFs & Bug Bounty Practice
+*   Targets and scripts are located in the targets/ directory.
+
+## Setup & Execution
+Execute any PoC using Foundry:
+
+    forge test --match-path test/[NamaFile].t.sol -vvv
+
+## Disclaimer
+All code in this repository is for educational purposes and authorized security research only.
