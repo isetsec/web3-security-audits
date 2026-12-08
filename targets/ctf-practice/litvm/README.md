@@ -1,7 +1,7 @@
-# LitVM — Infrastructure Security Assessment
+# LitVM - infrastructure security assessment
 
-Testnet investigation focused on Cross-chain Bridge Infrastructure, Relayer Operations, and Withdrawal Mechanisms (zkLTC & USDC).
+testnet investigation focused on cross-chain bridge infrastructure, relayer operations, and withdrawal mechanisms (zkLTC & USDC).
 
-## Findings
-* [01 - Bridge UI State Sync Failure](findings/01-bridge-ui-sync-failure.md) (P2)
-* [02 - Withdrawal Relayer CSP Crash](findings/02-withdrawal-relayer-csp-crash.md) (P2)
+## findings
+* [01 - bridge ui state sync failure](findings/01-bridge-ui-sync-failure.md) (P2)
+* [02 - withdrawal relayer csp crash](findings/02-withdrawal-relayer-csp-crash.md) (P2)
