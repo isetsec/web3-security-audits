@@ -1,6 +1,6 @@
-# Scroll — Security Analysis Notes
+# Scroll - security analysis notes
 
-Independent security analysis of publicly disclosed vulnerabilities and protocol behavior. These notes document threat intelligence and vulnerability breakdowns, not original findings.
+independent security analysis of publicly disclosed vulnerabilities and protocol behavior. these notes document threat intelligence and vulnerability breakdowns, not original findings.
 
-## Notes
-* [01 - Proof Validator Bounty Review](findings/01-proof-validator-bounty.md) — Public disclosure analysis (Nov 2026)
+## notes
+* [01 - proof validator bounty review](findings/01-proof-validator-bounty.md) - public disclosure analysis (nov 2026)
