@@ -5,3 +5,5 @@ rpc.sh
 out/
 corpus/
 crytic-export/
+targets/morpho-blue/
+targets/ajna-core/
