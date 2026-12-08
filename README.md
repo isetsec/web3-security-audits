@@ -1,29 +1,28 @@
-# Smart Contract Security Research - Setria Windra Z
+# smart contract security research - setria windra z
 
-Independent Smart Contract Security Researcher based in Batam, Indonesia.
+independent smart contract security researcher based in batam, indonesia.
 
-## Core Skills
-- DeFi Protocol Testing & Invariant Checking
-- Smart Contract Exploit Reproduction (Foundry PoC)
-- Mathematical Logic & State Transition Analysis
-- Access Control & Signature Verification Flaws
+## core skills
+- defi protocol testing & invariant checking
+- smart contract exploit reproduction (foundry poc)
+- mathematical logic & state transition analysis
+- access control & signature verification flaws
 
-## Proof of Work (PoCs)
-This repository contains my exploit reproductions and security research. 
+## proof of work (pocs)
+this repository contains my exploit reproductions and security research. 
 
-### Damn Vulnerable DeFi (Completed)
-*   [x] SideEntrance (Flashloan Manipulation)
-*   [x] Truster (Arbitrary Call)
-*   [x] The Rewarder (Accounting Flaw)
-*   (Tambahkan challenge lain yang sudah kamu selesaikan di sini)
+### damn vulnerable defi (completed)
+*   [x] sideentrance (flashloan manipulation)
+*   [x] truster (arbitrary call)
+*   [x] the rewarder (accounting flaw)
 
-### CTFs & Bug Bounty Practice
-*   Targets and scripts are located in the targets/ directory.
+### ctfs & bug bounty practice
+*   targets and scripts are located in the `targets/` directory.
 
-## Setup & Execution
-Execute any PoC using Foundry:
+## setup & execution
+execute any poc using foundry:
 
-    forge test --match-path test/[NamaFile].t.sol -vvv
+    forge test --match-path test/[filename].t.sol -vvv
 
-## Disclaimer
-All code in this repository is for educational purposes and authorized security research only.
+## disclaimer
+all code in this repository is for educational purposes and authorized security research only.
