@@ -7,3 +7,7 @@ corpus/
 crytic-export/
 targets/morpho-blue/
 targets/ajna-core/
+targets/angle-core/
+targets/sablier-v2-core/
+targets/zama-protocol/
+poc/dvt-pocs/unstoppable-poc/lib/
