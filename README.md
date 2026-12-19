@@ -15,6 +15,9 @@ current focus: defi protocols, merkle distributions, access control.
 
 | target | module | date | result | notes |
 |---|---|---|---|---|
+| euler-v2 | evault + periphery | 2026-12-19 | clean (no high/critical) | [link](notes/euler-v2-evault-audit-2026-12-19.md) |
+| euler-v2 | synths | 2026-12-16 | no high/critical (known low, dup oz audit) | [link](notes/euler-v2-synths-audit-2026-12-16.md) |
+| euler-evk | evk | 2026-12-12 | clean | [link](notes/euler-evk-audit-2026-12-12.md) |
 | sablier-v2-core | airdrops | 2026-12-11 | clean (no high/critical, 6 informational) | [link](notes/sablier-airdrops-audit-2026-12-11.md) |
 | zama-protocol | token (erc20 + oft adapter) | 2026-12-10 | clean | [link](notes/zama-token-audit-2026-12-10.md) |
 | angle-core | oracle, perpetual manager, stable master | 2026-12-09 | no p1/p2 | [link](notes/angle-core-audit-2026-12-09.md) |
@@ -33,7 +36,7 @@ this repository contains my exploit reproductions and security research.
 - litvm ctf 2026-11 — `targets/ctf-practice/2026-11-litvm/`
 
 ### research targets
-- morpho-blue, ajna-core, angle-core, zama-protocol, sablier-v2-core
+- morpho-blue, ajna-core, angle-core, zama-protocol, sablier-v2-core, euler-v2
 - located in `targets/` (some gitignored due to size)
 
 ## repo structure
