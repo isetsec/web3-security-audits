@@ -15,6 +15,7 @@ current focus: defi protocols, merkle distributions, access control.
 
 | target | module | date | result | notes |
 |---|---|---|---|---|
+| zama-protocol | host-contracts (fhevm) | 2026-12-19 | clean | [link](notes/zama-protocol-host-contracts-audit-2026-12-19.md) |
 | euler-v2 | evault + periphery | 2026-12-19 | clean (no high/critical) | [link](notes/euler-v2-evault-audit-2026-12-19.md) |
 | euler-v2 | synths | 2026-12-16 | no high/critical (known low, dup oz audit) | [link](notes/euler-v2-synths-audit-2026-12-16.md) |
 | euler-evk | evk | 2026-12-12 | clean | [link](notes/euler-evk-audit-2026-12-12.md) |
